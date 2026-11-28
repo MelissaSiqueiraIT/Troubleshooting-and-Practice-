@@ -1,4 +1,4 @@
-# Cisco IOS CLI Modes, Interface Configuration and Troubleshooting
+# Cisco IOS CLI Modes, Interface Configuration and Troubleshooting  (DATE: 2026/11/16)
 
 ## Overview
 
@@ -33,6 +33,11 @@ The objective is to understand the different IOS command modes, configure a netw
 | `no shutdown` | Administratively enable an interface |
 | `show ip interface brief` | Display interface IP addresses and operational status |
 | `show running-config` | Display the current running configuration |
+
+## Topology
+
+``` Router ------ PC ```
+
 
 ## Troubleshooting Demonstration
 
