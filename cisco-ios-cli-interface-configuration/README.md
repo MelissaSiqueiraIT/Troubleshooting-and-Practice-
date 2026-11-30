@@ -11,6 +11,7 @@ The objective is to understand the different IOS command modes, configure a netw
 
 - Navigate between Cisco IOS command modes.
 - Configure an IPv4 address and subnet mask on a router interface.
+- Identify an issue.
 - Understand the purpose of the `no shutdown` command.
 - Verify interface configuration and operational status.
 - Identify and correct a basic interface configuration issue.
@@ -21,15 +22,15 @@ The objective is to understand the different IOS command modes, configure a netw
 
 ## Cisco IOS Commands Practiced
 
-| Command | Purpose |
+| Commands | Purpose |
 |---|---|
-| `enable` - Enter Privileged EXEC mode.
-| `configure terminal` - Enter Global Configuration mode.
-| `interface <interface>` - Enter Interface Configuration mode.
-| `ip address <address> <subnet-mask>` - Assign an IPv4 address and subnet mask.
-| `no shutdown` - Administratively enable an interface.
-| `show ip interface brief` - Display interface IP addresses and operational status.
-| `show running-config` - Display the current running configuration.
+| `enable` | Enter Privileged EXEC mode. |
+| `configure terminal` | Enter Global Configuration mode. |
+| `interface \<interface\>` | Enter Interface Configuration mode. |
+| `ip address \<address\> \<subnet-mask\>` | Assign an IPv4 address and subnet mask. |
+| `no shutdown` | Administratively enable an interface. |
+| `show ip interface brief` | Display interface IP addresses and operational status. |
+| `show running-config` | Display the current running configuration. |
 
 ## Topology
 
@@ -41,20 +42,18 @@ connected to a PC through an Ethernet connection.
 The router's gigabitethernet0/0/0 interface is configured
 with the IPv4 address 192.168.1.1)
 
-## Troubleshooting Demonstration
+## What I did (Step by step)
 
-During this lab, an interface activation issue was intentionally introduced by leaving out the `no shutdown` command.
+| Step | Action |
+|---|---|
+| `enable` | Enter Privileged EXEC mode. |
+| `configure terminal` | Enter Global Configuration mode. |
+| `interface <interface>` | Enter Interface Configuration mode. |
+| `ip address <address> <subnet-mask>` | Assign an IPv4 address and subnet mask. |
+| `no shutdown` | Administratively enable an interface. |
+| `show ip interface brief` | Display interface IP addresses and operational status. |
+| `show running-config` | Display the current running configuration. |
 
-The `show ip interface brief` command was used to inspect the interface status and identify the issue.
-
-After identifying the cause, the interface was enabled and its status was verified again.
-
-This exercise demonstrates a basic troubleshooting workflow:
-
-1. Observe the interface status.
-2. Identify the configuration issue.
-3. Apply the appropriate correction.
-4. Verify the result.
 
 ## Practical Demonstration
 
