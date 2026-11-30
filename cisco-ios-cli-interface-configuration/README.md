@@ -1,4 +1,5 @@
-# Cisco IOS CLI Modes, Interface Configuration and Troubleshooting  (DATE: 2026/11/16)
+# LAB 1: Cisco IOS CLI Modes, Interface Configuration and Troubleshooting  (DATE: 2026/11/16)
+**Difficulty:** Easy
 
 ## Overview
 
@@ -16,28 +17,29 @@ The objective is to understand the different IOS command modes, configure a netw
 
 ## Technologies and Tools
 
-- Cisco Packet Tracer
-- Cisco IOS CLI
-- IPv4
-- Router interface configuration
-- Basic network troubleshooting
+- Cisco Packet Tracer - Cisco IOS CLI - IPv4 - Router interface configuration - Basic network troubleshooting
 
 ## Cisco IOS Commands Practiced
 
 | Command | Purpose |
 |---|---|
-| `enable` | Enter Privileged EXEC mode |
-| `configure terminal` | Enter Global Configuration mode |
-| `interface <interface>` | Enter Interface Configuration mode |
-| `ip address <address> <subnet-mask>` | Assign an IPv4 address and subnet mask |
-| `no shutdown` | Administratively enable an interface |
-| `show ip interface brief` | Display interface IP addresses and operational status |
-| `show running-config` | Display the current running configuration |
+| `enable` - Enter Privileged EXEC mode.
+| `configure terminal` - Enter Global Configuration mode.
+| `interface <interface>` - Enter Interface Configuration mode.
+| `ip address <address> <subnet-mask>` - Assign an IPv4 address and subnet mask.
+| `no shutdown` - Administratively enable an interface.
+| `show ip interface brief` - Display interface IP addresses and operational status.
+| `show running-config` - Display the current running configuration.
 
 ## Topology
 
 ``` Router ------ PC ```
 
+(The lab consists of a single Cisco router directly
+connected to a PC through an Ethernet connection.
+
+The router's gigabitethernet0/0/0 interface is configured
+with the IPv4 address 192.168.1.1)
 
 ## Troubleshooting Demonstration
 
