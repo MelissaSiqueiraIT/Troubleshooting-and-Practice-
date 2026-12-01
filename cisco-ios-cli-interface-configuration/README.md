@@ -46,7 +46,7 @@ with the IPv4 address 192.168.1.1)
 
 | Step | Action |
 |---|---|
-| `enable` | Enter Privileged EXEC mode. |
+| `1` | Enter Privileged EXEC mode. |
 | `configure terminal` | Enter Global Configuration mode. |
 | `interface <interface>` | Enter Interface Configuration mode. |
 | `ip address <address> <subnet-mask>` | Assign an IPv4 address and subnet mask. |
