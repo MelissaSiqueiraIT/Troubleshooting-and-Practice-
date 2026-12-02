@@ -79,6 +79,7 @@ interface gigabitethernet0/0/0
 ```
 
 This command takes me into Interface Configuration Mode, where I can apply settings specifically to this interface.
+<img width="728" height="276" alt="Captura de tela 2026-12-01 221321" src="https://github.com/user-attachments/assets/823354b3-bf81-436f-b9d8-d6410737d4f0" />
 
 ### Step 5 – Assign a Static IPv4 Address
 
