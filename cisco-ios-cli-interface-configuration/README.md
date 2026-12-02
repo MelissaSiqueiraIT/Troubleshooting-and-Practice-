@@ -197,10 +197,21 @@ The hands-on video demonstrates the lab execution, including:
 - Troubleshooting and correction
 
 **Video:** [Watch the hands-on demonstration](https://lnkd.in/p/dgQmYHUF])
+## Cisco IOS Commands Practiced
+
+| Commands | Purpose |
+|---|---|
+| `enable` | Enter Privileged EXEC mode. |
+| `configure terminal` | Enter Global Configuration mode. |
+| `interface \<interface\>` | Enter Interface Configuration mode. |
+| `ip address \<address\> \<subnet-mask\>` | Assign an IPv4 address and subnet mask. |
+| `no shutdown` | Administratively enable an interface. |
+| `show ip interface brief` | Display interface IP addresses and operational status. |
+| `show running-config` | Display the current running configuration. |
 
 ## Screenshots
 
-Screenshots documenting the lab will be available in the `screenshots/` directory.
+Screenshots documenting the lab will also be available in the `screenshots/` directory.
 
 ## Repository Contents
 
