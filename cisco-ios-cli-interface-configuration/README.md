@@ -51,6 +51,7 @@ with the IPv4 address 192.168.1.1)
 ### Step 1 – Access Router0's CLI
 
 I opened Router0 in Cisco Packet Tracer and accessed its **CLI (Command-Line Interface)** to begin configuring the router through Cisco IOS commands.
+<img width="713" height="639" alt="Captura de tela 2026-12-01 222020" src="https://github.com/user-attachments/assets/d25674c4-10ab-43ce-a66b-6061791682b2" />
 
 ### Step 2 – Enter Privileged EXEC Mode
 
@@ -69,6 +70,7 @@ I entered Global Configuration Mode to make changes to the router's configuratio
 ```bash
 configure terminal
 ```
+<img width="519" height="158" alt="Captura de tela 2026-12-01 221936" src="https://github.com/user-attachments/assets/997a184a-8a67-4f9f-923c-889a3dd77cd2" />
 
 This mode allows me to configure different aspects of the router, including its interfaces, IP addressing, and other network settings.
 
@@ -81,7 +83,7 @@ interface gigabitethernet0/0/0
 ```
 
 This command takes me into Interface Configuration Mode, where I can apply settings specifically to this interface.
-<img width="728" height="276" alt="Captura de tela 2026-12-01 221321" src="https://github.com/user-attachments/assets/823354b3-bf81-436f-b9d8-d6410737d4f0" />
+<img width="628" height="276" alt="Captura de tela 2026-12-01 221321" src="https://github.com/user-attachments/assets/823354b3-bf81-436f-b9d8-d6410737d4f0" />
 
 ### Step 5 – Assign a Static IPv4 Address
 
