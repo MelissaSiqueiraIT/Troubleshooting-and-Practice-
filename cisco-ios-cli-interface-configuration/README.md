@@ -51,6 +51,7 @@ with the IPv4 address 192.168.1.1)
 ### Step 1 – Access Router0's CLI
 
 I opened Router0 in Cisco Packet Tracer and accessed its **CLI (Command-Line Interface)** to begin configuring the router through Cisco IOS commands.
+
 <img width="713" height="639" alt="Captura de tela 2026-12-01 222020" src="https://github.com/user-attachments/assets/d25674c4-10ab-43ce-a66b-6061791682b2" />
 
 ### Step 2 – Enter Privileged EXEC Mode
@@ -112,6 +113,7 @@ I used the following command to check the router's interface information:
 ```bash
 show ip interface brief
 ```
+<img width="686" height="480" alt="Captura de tela 2026-12-01 222241" src="https://github.com/user-attachments/assets/abc0b176-9be4-46df-b0e3-abf9cb4ff30c" />
 
 This command displays a summary of the router's interfaces, including:
 
@@ -126,7 +128,7 @@ I noticed that GigabitEthernet0/0/0 had the correct IP address assigned, and its
 
 However, its status was `administratively down`, indicating that the interface was administratively disabled.
 
-This meant that assigning the IP address alone was not enough to bring the interface online.
+This meant that assigning the IP address alone was not enough to enable the interface.
 
 ### Step 8 – Return to Global Configuration Mode
 
@@ -157,6 +159,7 @@ no shutdown
 ```
 
 This command removes the administrative shutdown state and allows the interface to become operational, provided that the physical connection and other necessary conditions are correct.
+<img width="642" height="511" alt="image" src="https://github.com/user-attachments/assets/b9692336-4cba-4fd8-a4e2-be13b5d3eaba" />
 
 ### Step 11 – Exit Configuration Mode
 
@@ -182,6 +185,7 @@ This time, GigabitEthernet0/0/0 displayed:
 - **Protocol:** `up`
 
 The interface was now operational, confirming that the administrative shutdown issue had been resolved successfully.
+<img width="643" height="335" alt="Captura de tela 2026-12-01 222445" src="https://github.com/user-attachments/assets/bb3ed4df-f91f-4eb4-a0fe-47b9a55221ed" />
 
 ### Final Result
 
