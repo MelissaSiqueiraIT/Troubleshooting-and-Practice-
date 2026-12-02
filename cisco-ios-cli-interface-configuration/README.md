@@ -20,6 +20,15 @@ The objective is to understand the different IOS command modes, configure a netw
 
 - Cisco Packet Tracer - Cisco IOS CLI - IPv4 - Router interface configuration - Basic network troubleshooting
 
+- ## Practical Demonstration
+
+The hands-on video demonstrates the lab execution, including:
+
+- Cisco IOS command-line navigation, interface configuration, configuration verification, identification of the intentionally introduced issue,
+  troubleshooting and correction, real-time, narrated demonstration in English, showing the configuration process while explaining each command.
+
+**Video:** [Watch the hands-on demonstration](https://lnkd.in/p/dgQmYHUF])
+
 ## Cisco IOS Commands Practiced
 
 | Commands | Purpose |
@@ -91,7 +100,7 @@ This command takes me into Interface Configuration Mode, where I can apply setti
 I manually assigned an IPv4 address and subnet mask to the selected interface:
 
 ```bash
-ip address 192.169.1.1 255.255.255.0
+ip address 192.168.1.1 255.255.255.0
 ```
 
 I used this command to configure a static IPv4 address instead of relying on DHCP. The address identifies the interface on the network, while the subnet mask (`255.255.255.0`) defines the network portion of the address.
@@ -179,7 +188,7 @@ show ip interface brief
 
 This time, GigabitEthernet0/0/0 displayed:
 
-- **IP-Address:** `192.169.1.1`
+- **IP-Address:** `192.168.1.1`
 - **Method:** `manual`
 - **Status:** `up`
 - **Protocol:** `up`
@@ -194,17 +203,6 @@ I successfully configured a static IPv4 address on Router0's GigabitEthernet0/0/
 This exercise helped me understand the different Cisco IOS CLI modes, basic interface configuration, IPv4 addressing, and how to use verification commands to identify and troubleshoot interface connectivity issues.
 
 
-## Practical Demonstration
-
-The hands-on video demonstrates the lab execution, including:
-
-- Cisco IOS command-line navigation
-- Interface configuration
-- Configuration verification
-- Identification of the intentionally introduced issue
-- Troubleshooting and correction
-
-**Video:** [Watch the hands-on demonstration](https://lnkd.in/p/dgQmYHUF])
 ## Cisco IOS Commands Practiced
 
 | Commands | Purpose |
@@ -212,6 +210,7 @@ The hands-on video demonstrates the lab execution, including:
 | `enable` | Enter Privileged EXEC mode. |
 | `configure terminal` | Enter Global Configuration mode. |
 | `interface \<interface\>` | Enter Interface Configuration mode. |
+| `end` | Returns directly to Privileged EXEC Mode. |
 | `ip address \<address\> \<subnet-mask\>` | Assign an IPv4 address and subnet mask. |
 | `no shutdown` | Administratively enable an interface. |
 | `show ip interface brief` | Display interface IP addresses and operational status. |
