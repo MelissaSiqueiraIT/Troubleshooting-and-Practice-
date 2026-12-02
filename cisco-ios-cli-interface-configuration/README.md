@@ -120,8 +120,8 @@ This command displays a summary of the router's interfaces, including:
 - **IP-Address:** The IPv4 address assigned to the interface.
 - **OK?:** Indicates whether the IP address is considered valid.
 - **Method:** Shows how the IP address was obtained or configured.
-- **Status:** Indicates the interface's physical or administrative status.
-- **Protocol:** Indicates whether the line protocol is operational.
+- **Status:** Indicates the administrative and physical state of the interface.
+- **Protocol:** Indicates the operational state of the interface's line protocol.
 
 I noticed that GigabitEthernet0/0/0 had the correct IP address assigned, and its method was displayed as `manual`, confirming that I had configured the address manually.
 
@@ -184,6 +184,7 @@ This time, GigabitEthernet0/0/0 displayed:
 - **Protocol:** `up`
 
 The interface was now operational, confirming that the administrative shutdown issue had been resolved successfully.
+The `up/up` state indicates that both the physical interface and the line protocol are operational.
 <img width="643" height="335" alt="Captura de tela 2026-12-01 222445" src="https://github.com/user-attachments/assets/bb3ed4df-f91f-4eb4-a0fe-47b9a55221ed" />
 
 ### Final Result
@@ -214,8 +215,8 @@ Screenshots documenting the lab will also be available in the `screenshots/` dir
 
 - `README.md` — Lab documentation
 - `screenshots/` — Screenshots of the topology, configuration, and verification
-- `configuration/` — Practiced commands and configuration notes
 - `video/` — Link to the practical demonstration
+- `showipinterfacebrief.pkt/` — The packet tracer file
 
 ## Key Learning Outcome
 
