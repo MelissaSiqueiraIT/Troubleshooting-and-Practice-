@@ -35,6 +35,7 @@ The objective is to understand the different IOS command modes, configure a netw
 ## Topology
 
 ``` Router ------ PC ```
+
 <img width="422" height="266" alt="image" src="https://github.com/user-attachments/assets/a65672ce-453b-4887-8e99-36adda8a5e00" />
 
 (The lab consists of a single Cisco router directly
