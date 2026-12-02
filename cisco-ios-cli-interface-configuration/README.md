@@ -44,15 +44,145 @@ with the IPv4 address 192.168.1.1)
 
 ## What I did (Step by step)
 
-| Step | Action |
-|---|---|
-| `1` | Enter Privileged EXEC mode. |
-| `configure terminal` | Enter Global Configuration mode. |
-| `interface <interface>` | Enter Interface Configuration mode. |
-| `ip address <address> <subnet-mask>` | Assign an IPv4 address and subnet mask. |
-| `no shutdown` | Administratively enable an interface. |
-| `show ip interface brief` | Display interface IP addresses and operational status. |
-| `show running-config` | Display the current running configuration. |
+## Step-by-Step Configuration and Troubleshooting
+
+### Step 1 – Access Router0's CLI
+
+I opened Router0 in Cisco Packet Tracer and accessed its **CLI (Command-Line Interface)** to begin configuring the router through Cisco IOS commands.
+
+### Step 2 – Enter Privileged EXEC Mode
+
+I typed the following command to enter Privileged EXEC Mode:
+
+```bash
+enable
+```
+
+This mode provides access to privileged commands, including diagnostic and configuration-related commands that are not available in User EXEC Mode.
+
+### Step 3 – Enter Global Configuration Mode
+
+I entered Global Configuration Mode to make changes to the router's configuration:
+
+```bash
+configure terminal
+```
+
+This mode allows me to configure different aspects of the router, including its interfaces, IP addressing, and other network settings.
+
+### Step 4 – Select the GigabitEthernet0/0/0 Interface
+
+I selected the router's GigabitEthernet0/0/0 interface to configure its network settings:
+
+```bash
+interface gigabitethernet0/0/0
+```
+
+This command takes me into Interface Configuration Mode, where I can apply settings specifically to this interface.
+
+### Step 5 – Assign a Static IPv4 Address
+
+I manually assigned an IPv4 address and subnet mask to the selected interface:
+
+```bash
+ip address 192.169.1.1 255.255.255.0
+```
+
+I used this command to configure a static IPv4 address instead of relying on DHCP. The address identifies the interface on the network, while the subnet mask (`255.255.255.0`) defines the network portion of the address.
+
+### Step 6 – Exit Configuration Mode
+
+After completing the IP address configuration, I returned to Privileged EXEC Mode:
+
+```bash
+end
+```
+
+This command exits the configuration modes and returns directly to Privileged EXEC Mode, allowing me to execute verification commands.
+
+### Step 7 – Verify the Interface Status
+
+I used the following command to check the router's interface information:
+
+```bash
+show ip interface brief
+```
+
+This command displays a summary of the router's interfaces, including:
+
+- **Interface:** The interface name.
+- **IP-Address:** The IPv4 address assigned to the interface.
+- **OK?:** Indicates whether the IP address is considered valid.
+- **Method:** Shows how the IP address was obtained or configured.
+- **Status:** Indicates the interface's physical or administrative status.
+- **Protocol:** Indicates whether the line protocol is operational.
+
+I noticed that GigabitEthernet0/0/0 had the correct IP address assigned, and its method was displayed as `manual`, confirming that I had configured the address manually.
+
+However, its status was `administratively down`, indicating that the interface was administratively disabled.
+
+This meant that assigning the IP address alone was not enough to bring the interface online.
+
+### Step 8 – Return to Global Configuration Mode
+
+To investigate and correct the issue, I entered Global Configuration Mode again:
+
+```bash
+configure terminal
+```
+
+This allowed me to access the interface configuration and change its administrative state.
+
+### Step 9 – Select the Interface Again
+
+I selected the same GigabitEthernet0/0/0 interface:
+
+```bash
+interface gigabitethernet0/0/0
+```
+
+This returned me to Interface Configuration Mode, where I could enable the interface.
+
+### Step 10 – Enable the Interface
+
+I used the following command to administratively enable the interface:
+
+```bash
+no shutdown
+```
+
+This command removes the administrative shutdown state and allows the interface to become operational, provided that the physical connection and other necessary conditions are correct.
+
+### Step 11 – Exit Configuration Mode
+
+After enabling the interface, I returned to Privileged EXEC Mode:
+
+```bash
+end
+```
+
+### Step 12 – Verify the Results
+
+Finally, I executed the verification command again:
+
+```bash
+show ip interface brief
+```
+
+This time, GigabitEthernet0/0/0 displayed:
+
+- **IP-Address:** `192.169.1.1`
+- **Method:** `manual`
+- **Status:** `up`
+- **Protocol:** `up`
+
+The interface was now operational, confirming that the administrative shutdown issue had been resolved successfully.
+
+### Final Result
+
+I successfully configured a static IPv4 address on Router0's GigabitEthernet0/0/0 interface, identified an administrative shutdown issue using `show ip interface brief`, and resolved it with the `no shutdown` command.
+
+This exercise helped me understand the different Cisco IOS CLI modes, basic interface configuration, IPv4 addressing, and how to use verification commands to identify and troubleshoot interface connectivity issues.
 
 
 ## Practical Demonstration
