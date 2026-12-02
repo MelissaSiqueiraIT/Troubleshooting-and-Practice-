@@ -215,7 +215,6 @@ Screenshots documenting the lab will also be available in the `screenshots/` dir
 
 - `README.md` — Lab documentation
 - `screenshots/` — Screenshots of the topology, configuration, and verification
-- `video/` — Link to the practical demonstration
 - `showipinterfacebrief.pkt/` — The packet tracer file
 
 ## Key Learning Outcome
