@@ -20,27 +20,17 @@ The objective is to understand the different IOS command modes, configure a netw
 
 - Cisco Packet Tracer - Cisco IOS CLI - IPv4 - Router interface configuration - Basic network troubleshooting
 
-- ## Practical Demonstration
+ ## Practical Demonstration
 
 The hands-on video demonstrates the lab execution, including:
 
-- Cisco IOS command-line navigation, interface configuration, configuration verification, identification of the intentionally introduced issue,
-  troubleshooting and correction, real-time, narrated demonstration in English, showing the configuration process while explaining each command.
+- Real-time hands-on demonstration with English voice-over, explaining each configuration step and command, Cisco IOS command-line navigation,
+ interface configuration, configuration verification, identification of the intentionally introduced issue,
+  troubleshooting and correction
 
 **Video:** [Watch the hands-on demonstration](https://lnkd.in/p/dgQmYHUF])
 
-## Cisco IOS Commands Practiced
-
-| Commands | Purpose |
-|---|---|
-| `enable` | Enter Privileged EXEC mode. |
-| `configure terminal` | Enter Global Configuration mode. |
-| `interface \<interface\>` | Enter Interface Configuration mode. |
-| `ip address \<address\> \<subnet-mask\>` | Assign an IPv4 address and subnet mask. |
-| `no shutdown` | Administratively enable an interface. |
-| `show ip interface brief` | Display interface IP addresses and operational status. |
-| `show running-config` | Display the current running configuration. |
-
+ 
 ## Topology
 
 ``` Router ------ PC ```
@@ -209,12 +199,12 @@ This exercise helped me understand the different Cisco IOS CLI modes, basic inte
 |---|---|
 | `enable` | Enter Privileged EXEC mode. |
 | `configure terminal` | Enter Global Configuration mode. |
-| `interface \<interface\>` | Enter Interface Configuration mode. |
+| `interface gigabitethernet0/0/0` | Enter Interface Configuration mode. |
 | `end` | Returns directly to Privileged EXEC Mode. |
-| `ip address \<address\> \<subnet-mask\>` | Assign an IPv4 address and subnet mask. |
+| `ip address 192.168.1.1 255.255.255.0` | Assign an IPv4 address and subnet mask. |
 | `no shutdown` | Administratively enable an interface. |
 | `show ip interface brief` | Display interface IP addresses and operational status. |
-| `show running-config` | Display the current running configuration. |
+
 
 ## Screenshots
 
